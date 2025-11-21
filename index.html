@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nkemkah David Chukwudubem | AI Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="chat-wrapper">
+        <!-- Top Bar -->
+        <header class="chat-top">
+            <div class="top-content">
+                <div class="bot-badge">
+                    <span class="bot-icon">🤖</span>
+                    <div class="bot-info">
+                        <h1>AI CHATBOT</h1>
+                    </div>
+                </div>
+                <div class="student-card">
+                    <div class="student-details">
+                        <p><strong>Nkemkah David Chukwudubem</strong></p>
+                        <p class="student-id">23CG034097</p>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Conversation Section -->
+        <main class="chat-body">
+            <div class="messages-area" id="chatMessages">
+                <!-- Intro Message -->
+                <section class="intro-screen" id="welcomeScreen">
+                    <div class="intro-icon">👋</div>
+                    <h2 class="intro-title">Hello Awa, Good Morning</h2>
+                    <h3 class="intro-subtitle">What Can I <span class="highlight">Help You With?</span></h3>
+                    <p class="intro-text">Type a question or give a command to begin...</p>
+                </section>
+            </div>
+        </main>
+
+        <!-- Input Section -->
+        <div class="input-area">
+            <form id="questionForm" class="chat-form">
+                <div class="input-box">
+                    <textarea 
+                        id="questionInput" 
+                        placeholder="Ask something or give a command..." 
+                        rows="1" 
+                        required
+                    ></textarea>
+                    <button type="submit" id="submitBtn" class="send-button">
+                        <span class="button-icon">📤</span>
+                        <span class="loading-spinner" style="display: none;">⏳</span>
+                    </button>
+                </div>
+                <div class="extra-actions">
+                    <button type="button" class="action-btn">
+                        <span>✍️</span> Think
+                    </button>
+                    <button type="button" class="action-btn">
+                        <span>🎨</span> Generate Image
+                    </button>
+                    <button type="button" class="action-btn">
+                        <span>📊</span> Research
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
